@@ -1,0 +1,26 @@
+{
+	"name": "action",
+	"version": "0.0.0",
+	"private": true,
+	"scripts": {
+		"deploy": "wrangler deploy",
+		"dev": "wrangler dev --port 17004 --local",
+		"start": "wrangler dev --port 17004 --remote",
+		"test": "vitest",
+		"cf-typegen": "wrangler types"
+	},
+	"devDependencies": {
+		"@cloudflare/vitest-pool-workers": "^0.6.4",
+		"@cloudflare/workers-types": "^4.20250214.0",
+		"typescript": "^5.5.2",
+		"vitest": "~2.1.9",
+		"wrangler": "^3.109.2"
+	},
+	"dependencies": {
+		"@getpara/server-sdk": "^1.4.0",
+		"@getpara/viem-v2-integration": "^1.4.0",
+		"@t3-oss/env-nextjs": "^0.12.0",
+		"abitype": "^1.0.8",
+		"zod": "^3.24.2"
+	}
+}
